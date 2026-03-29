@@ -1,0 +1,5 @@
+{
+  "name": "Flame Grill Burgers",
+  "description": "A premium Burger King-inspired food ordering platform with a cinematic UI, real-time cart, and secure checkout.",
+  "requestFramePermissions": ["geolocation"]
+}
